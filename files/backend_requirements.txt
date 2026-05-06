@@ -1,0 +1,25 @@
+# LLM & NLP
+langchain-ollama==0.1.1
+langchain==0.1.17
+langchain-community==0.0.38
+ollama==0.1.33
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+werkzeug==3.0.1
+
+# Database & Caching
+redis==5.0.1
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0
+python-dateutil==2.8.2
+
+# Search
+duckduckgo-search==3.9.0
+
+# Optional: For better performance
+gunicorn==21.2.0
+gevent==23.9.1
